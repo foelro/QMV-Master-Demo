@@ -22,5 +22,6 @@ var $plugins =
 {"name":"========================","status":true,"description":"","parameters":{}},
 {"name":"QPathfind","status":true,"description":"<QPathfind>\r\nA* Pathfinding algorithm","parameters":{"Diagonals":"false","Any Angle":"true","Intervals":"100","Smart Wait":"60","Dash on Mouse":"false"}},
 {"name":"QSight","status":true,"description":"<QSight>\r\nReal time line of sight","parameters":{"See Through Terrain":"[]","Show":"false"}},
-{"name":"QImport","status":true,"description":"<QImport>\r\nLets you import text from other game objects or txt files","parameters":{}}
+{"name":"QImport","status":true,"description":"<QImport>\r\nLets you import text from other game objects or txt files","parameters":{}},
+{"name":"LyricMaker","status":true,"description":"<LyricMaker> Generate random lyrics","parameters":{"Default Style":"Pop","Verses":"2","Verse Lines":"8","Verse Rhyme Scheme":"ABAB","Chorus Repeats":"2","Chorus Lines":"4","Chorus Rhyme Scheme":"AABB","Allow Save to File":"true","Output Folder":"lyrics"}}
 ];
